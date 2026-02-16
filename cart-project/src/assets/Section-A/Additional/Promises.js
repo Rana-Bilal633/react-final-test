@@ -1,0 +1,1 @@
+// Promises are used to handle the apis whether it is resolve or reject from the server

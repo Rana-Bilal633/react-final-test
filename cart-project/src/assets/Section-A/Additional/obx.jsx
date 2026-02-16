@@ -1,0 +1,1 @@
+// MobX computed values are the values which we get by derived valued

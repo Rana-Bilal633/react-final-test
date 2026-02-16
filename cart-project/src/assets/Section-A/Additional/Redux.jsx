@@ -1,0 +1,1 @@
+// Redux middleware is a function which runs between the dispatch function and reducer 

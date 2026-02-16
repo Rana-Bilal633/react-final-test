@@ -1,0 +1,1 @@
+// React rerendering behaviour means , in react when the child components renders , the parents components also renders every time .... in its solution, react give us usememo and usecallback hooks to prevents that rerenderings
